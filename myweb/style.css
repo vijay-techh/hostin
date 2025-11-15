@@ -1,0 +1,16 @@
+h1{
+    text-align: center;
+    color: white;
+    background-color: black    ;
+    scroll-behavior: auto;
+}
+
+
+p{
+    font-style: italic;
+    font-size: 50px;
+    
+}
+*{
+    background-color: gold;
+}
